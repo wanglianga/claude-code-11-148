@@ -1,0 +1,16 @@
+services:
+  grammar-forest-workbench:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: grammar-forest-workbench:1.0.0
+    container_name: grammar-forest-workbench
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    # 纯前端静态站点：所有解析计算发生在浏览器内，不依赖任何后端/外部解析服务
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/"]
+      interval: 10s
+      timeout: 3s
+      retries: 6

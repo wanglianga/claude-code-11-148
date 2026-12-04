@@ -1,0 +1,28 @@
+{
+  "name": "grammar-forest-workbench",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "浏览器端 CFG 文法编排与共享推导森林解析实验台（手写 TS 解析，无外部解析服务）",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host --port 8080",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.3",
+    "fake-indexeddb": "^6.2.8",
+    "jsdom": "^25.0.1",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.4"
+  }
+}
